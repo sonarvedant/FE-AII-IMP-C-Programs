@@ -1,0 +1,1 @@
+// to find a element in an array and display the index o fthat element using function 

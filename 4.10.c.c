@@ -1,0 +1,1 @@
+//write a program to search a number within array
